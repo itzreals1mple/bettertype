@@ -1,4 +1,4 @@
-# BETTER AI
+# BETTER TYPE
 
 Saklı Tutulan Haklar
 
